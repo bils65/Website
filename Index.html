@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bilszim</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 15px 25px;
+            background: rgba(15, 23, 42, 0.95);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 100px 20px 50px;
+            background: linear-gradient(135deg, #0f172a, #172554);
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #38bdf8;
+            color: #082f49;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 30px;
+            color: #38bdf8;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #38bdf8;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .about {
+            text-align: center;
+        }
+
+        .about p {
+            color: #cbd5e1;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #020617;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 12px 15px;
+            }
+
+            .logo {
+                font-size: 18px;
+            }
+
+            nav a {
+                margin-left: 7px;
+                font-size: 12px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Website Bils abcd</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">Tentang</a>
+            <a href="#fitur">Fitur</a>
+        </nav>
+    </header>
+
+
+    <section class="hero" id="home">
+        <div>
+            <h1>Selamat Datang di <span>Website bils</span></h1>
+
+            <p>
+                Ini adalah website pribadi yang dibuat menggunakan
+                HTML, CSS, dan JavaScript.
+            </p>
+
+            <button class="btn" onclick="mulai()">
+                Mulai
+            </button>
+        </div>
+    </section>
+
+
+    <section id="about">
+        <h2 class="title">Tentang Website</h2>
+
+        <div class="about">
+            <p>
+                Website ini bisa kamu gunakan sebagai website pribadi,
+                portofolio, halaman informasi, atau dikembangkan lagi
+                menjadi website yang lebih besar.
+            </p>
+        </div>
+    </section>
+
+
+    <section id="fitur">
+        <h2 class="title">Fitur</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>⚡ Cepat</h3>
+                <p>
+                    Website ringan sehingga nyaman digunakan
+                    di HP maupun komputer.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>📱 Responsive</h3>
+                <p>
+                    Tampilan otomatis menyesuaikan ukuran layar.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🎨 Modern</h3>
+                <p>
+                    Desain sederhana dengan tampilan modern
+                    dan mudah dikembangkan.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <footer>
+        © xxxx WebsiteBilsabcd
+    </footer>
+
+
+    <script>
+        function mulai() {
+            alert("Selamat datang di Website bils!");
+        }
+    </script>
+
+</body>
+</html>
